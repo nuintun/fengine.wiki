@@ -43,7 +43,7 @@ Hello，各位童鞋大家好：
   </body>
 </html>
 ```
-就是个布局文件，文档的头部和尾部每个文件都会引用，但是又不适合用```include```的方式，这是就可以用布局文件来实现啦，```<!-- slot -->```会被替换为入口文件的内容。例如下面一个入口文件```index.html```：
+就是个布局文件，文档的头部和尾部每个文件都会引用，但是又不适合用```include```的方式，这是就可以用布局文件来实现啦，```<!-- slot -->```会被替换为入口文件的内容。例如根目录下面有个入口文件```index.html```：
 ```html
 <p>Hello, I'm index.html</p>
 ```
@@ -58,7 +58,7 @@ Hello，各位童鞋大家好：
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
     <meta content="text/html; charset=utf-8" http-equiv="content-type"/>
     <link type="text/css" rel="stylesheet" href="/Assets/style/default/base.css"/>
-    <link type="text/css" rel="stylesheet" href="/Assets/style/default/{{dirname}}{{filename}}.css"/>
+    <link type="text/css" rel="stylesheet" href="/Assets/style/default/index.css"/>
   </head>
   <body>
     <noscript>
